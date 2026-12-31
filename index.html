@@ -1,38 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מקוה טהרה בני יואל</title>
 
-    <title>מקוה טהרה בני יואל</title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
 
-    <meta http-equiv="refresh"
-          content="0; url=https://bymikvah1.netlify.app">
+    iframe {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
 
-    <script>
-        window.location.replace("https://bymikvah1.netlify.app");
-    </script>
+    /* Covers the Netlify badge in the lower-right corner */
+    #netlify-badge-cover {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      width: 205px;
+      height: 65px;
+      background: #f6f4ef;
+      z-index: 2147483647;
+    }
+  </style>
 </head>
-
 <body>
-    <p>
-        <a href="https://bymikvah1.netlify.app">
-            Click here to enter
-        </a>
-    </p>
-<style>
-  #netlify-badge-cover {
-    position: fixed;
-    right: 0;
-    bottom: 0;
-    width: 205px;
-    height: 65px;
-    background: #f6f4ef;
-    z-index: 2147483647;
-    pointer-events: auto;
-  }
-</style>
+  <iframe
+    src="https://bymikvah1.netlify.app/"
+    title="מקוה טהרה בני יואל"
+    allow="fullscreen">
+  </iframe>
 
-<div id="netlify-badge-cover" aria-hidden="true"></div>
+  <div id="netlify-badge-cover" aria-hidden="true"></div>
 </body>
 </html>
